@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Currículo – Thiago Monteiro Zanluca</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      font-size: 14px;
+      line-height: 1.6;
+      color: #1a1a2e;
+      background: #f5f5f5;
+    }
+
+    .page {
+      max-width: 860px;
+      margin: 40px auto;
+      background: #fff;
+      padding: 52px 60px;
+      box-shadow: 0 4px 32px rgba(0,0,0,0.10);
+    }
+
+    /* ── HEADER ── */
+    header {
+      border-bottom: 3px solid #2563eb;
+      padding-bottom: 20px;
+      margin-bottom: 28px;
+    }
+
+    header h1 {
+      font-size: 30px;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+      color: #0f172a;
+    }
+
+    header .title {
+      font-size: 15px;
+      font-weight: 600;
+      color: #2563eb;
+      margin-top: 4px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    header .contact {
+      margin-top: 10px;
+      font-size: 13px;
+      color: #475569;
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    header .contact span::before {
+      margin-right: 4px;
+    }
+
+    /* ── SECTIONS ── */
+    section {
+      margin-bottom: 28px;
+    }
+
+    section h2 {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: #2563eb;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 5px;
+      margin-bottom: 14px;
+    }
+
+    p {
+      color: #334155;
+      margin-bottom: 8px;
+    }
+
+    /* ── EXPERIENCE / EDUCATION ── */
+    .entry {
+      margin-bottom: 20px;
+    }
+
+    .entry-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 4px;
+    }
+
+    .entry-header .company {
+      font-weight: 700;
+      font-size: 15px;
+      color: #0f172a;
+    }
+
+    .entry-header .period {
+      font-size: 12px;
+      color: #64748b;
+      white-space: nowrap;
+    }
+
+    .entry .role {
+      font-size: 13px;
+      font-weight: 600;
+      color: #2563eb;
+      margin-bottom: 6px;
+    }
+
+    .entry ul {
+      padding-left: 18px;
+      color: #334155;
+    }
+
+    .entry ul li {
+      margin-bottom: 4px;
+    }
+
+    .entry p {
+      margin-bottom: 6px;
+    }
+
+    /* ── SKILLS ── */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px 32px;
+    }
+
+    .skill-group strong {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: #64748b;
+      display: block;
+      margin-bottom: 3px;
+    }
+
+    .skill-group span {
+      color: #334155;
+      font-size: 13px;
+    }
+
+    /* ── TAGS ── */
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .tag {
+      background: #eff6ff;
+      color: #1d4ed8;
+      border: 1px solid #bfdbfe;
+      border-radius: 4px;
+      padding: 2px 8px;
+      font-size: 12px;
+      font-weight: 500;
+    }
+
+    /* ── HIGHLIGHTS ── */
+    .highlights {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px 32px;
+    }
+
+    .highlights li {
+      list-style: none;
+      padding-left: 14px;
+      position: relative;
+      color: #334155;
+      font-size: 13px;
+    }
+
+    .highlights li::before {
+      content: '→';
+      position: absolute;
+      left: 0;
+      color: #2563eb;
+      font-size: 11px;
+      top: 1px;
+    }
+
+    @media print {
+      body { background: #fff; }
+      .page { margin: 0; box-shadow: none; padding: 32px 40px; }
+    }
+  </style>
+</head>
+<body>
+<div class="page">
+
+  <!-- HEADER -->
+  <header>
+    <h1>Thiago Monteiro Zanluca</h1>
+    <div class="title">Engenheiro de Software · Especialista Front-End</div>
+    <div class="contact">
+      <span>📍 Joinville, Santa Catarina</span>
+      <span>thiagozanluca@gmail.com</span>
+    </div>
+  </header>
+
+  <!-- SOBRE -->
+  <section>
+    <h2>Sobre mim</h2>
+    <p>
+      Sou engenheiro de software full stack com foco em front-end, quase cinco anos na Conta Azul — e antes disso, uma trajetória que passa por logística, finanças, matemática e desenvolvimento de sistemas. Essa bagagem diversa me ajuda a enxergar problemas além do código.
+    </p>
+    <p>
+      No dia a dia, trabalho perto de infraestrutura de front-end, arquitetura, pipelines e evolução de stack. Me importo muito com qualidade: se vai pra produção, vai bem feito. Gosto de puxar a régua pra cima, mas sem perder a leveza — acho que o time rende muito mais quando a troca é aberta e o ambiente é colaborativo.
+    </p>
+    <p>
+      Fora do trabalho fico estudando como as evoluções em tecnologia impactam a vida das pessoas, bolando projetos pessoais, e sempre tentando ser um pouco melhor do que ontem — como profissional e como pessoa.
+    </p>
+  </section>
+
+  <!-- EXPERIÊNCIA -->
+  <section>
+    <h2>Experiência Profissional</h2>
+
+    <div class="entry">
+      <div class="entry-header">
+        <span class="company">Conta Azul</span>
+        <span class="period">Maio 2021 – presente · ~4 anos e 10 meses</span>
+      </div>
+      <div class="role">Engenheiro Front-End Sênior</div>
+      <p>
+        Entrei como júnior e cresci até sênior passando por squads de negócio e depois pelos times de plataforma — Design System, Frameworks, Cross e Platform. Hoje atuo no time core, responsável por construir ferramentas internas que escalam nosso produto e melhoram a experiência de desenvolvimento para toda a engenharia.
+      </p>
+      <ul>
+        <li>Construção e manutenção de pipelines e infraestrutura de front-end para um produto usado por mais de 100 mil clientes.</li>
+        <li>Evolução da arquitetura front-end, componentização e manutenção da stack tecnológica (Vue.js + Node.js).</li>
+        <li>Resolução de problemas críticos em produção, especialmente os relacionados a front-end.</li>
+        <li>Implementação de alertas de monitoramento de front-end e mecanismo de refresh de tokens.</li>
+        <li>Passagem por múltiplos squads de negócio — fiscal, financeiro, contabilidade — antes de migrar para plataforma.</li>
+        <li>Compartilhamento ativo de conhecimento técnico e apoio a outros engenheiros do time.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-header">
+        <span class="company">Dalmark Systems</span>
+        <span class="period">Fev 2018 – Mai 2021 · 3 anos e 3 meses</span>
+      </div>
+      <div class="role">Desenvolvedor de Software · Estagiário → Pleno</div>
+      <p>
+        Foi onde aprendi a programar de verdade. Entrei como estagiário e saí como desenvolvedor pleno, com experiência prática em um conjunto bem variado de tecnologias e domínios.
+      </p>
+      <ul>
+        <li>Desenvolvimento de aplicação de gestão de documentos.</li>
+        <li>Criação de ferramenta de relatórios personalizados com drag-and-drop.</li>
+        <li>Desenvolvimento de aplicação WMS mobile (React Native).</li>
+        <li>Stack utilizada: React, React Native, Node.js, PostgreSQL, MongoDB, Java, Groovy e Grails.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-header">
+        <span class="company">Experiências anteriores</span>
+        <span class="period">Até 2018</span>
+      </div>
+      <div class="role">Separador de Mercadorias · Analista Financeiro · Professor de Matemática · Estagiário de Estatísticas (DETRAN)</div>
+      <p>
+        Essas experiências me deram uma visão bem prática de como os processos funcionam fora do código — logística, gestão financeira, operações de depósito. Hoje isso me ajuda a conversar com times de negócio e entender o impacto real do que construo.
+      </p>
+    </div>
+  </section>
+
+  <!-- FORMAÇÃO -->
+  <section>
+    <h2>Formação Acadêmica</h2>
+
+    <div class="entry">
+      <div class="entry-header">
+        <span class="company">Univille</span>
+        <span class="period">Concluído em 2011</span>
+      </div>
+      <div class="role">Licenciatura em Matemática</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-header">
+        <span class="company">Tecnólogo em Análise e Desenvolvimento de Sistemas</span>
+        <span class="period">Iniciado em 2017</span>
+      </div>
+      <div class="role">Cursando (em pausa)</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-header">
+        <span class="company">Curso Técnico em Design de Interiores</span>
+        <span class="period">Concluído</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- HABILIDADES TÉCNICAS -->
+  <section>
+    <h2>Habilidades Técnicas</h2>
+    <div class="skills-grid">
+      <div class="skill-group">
+        <strong>Front-End</strong>
+        <span>Vue.js, React, Next.js, HTML, CSS, JavaScript, componentização, Design System</span>
+      </div>
+      <div class="skill-group">
+        <strong>Back-End</strong>
+        <span>Node.js, Java, Groovy, Grails</span>
+      </div>
+      <div class="skill-group">
+        <strong>Bancos de Dados</strong>
+        <span>PostgreSQL, MongoDB, SQLite, Oracle</span>
+      </div>
+      <div class="skill-group">
+        <strong>Infraestrutura & Tooling</strong>
+        <span>Pipelines CI/CD, arquitetura front-end, monitoramento, ferramentas de DX</span>
+      </div>
+      <div class="skill-group">
+        <strong>Mobile</strong>
+        <span>React Native</span>
+      </div>
+      <div class="skill-group">
+        <strong>Outros</strong>
+        <span>Uso eficiente de LLMs, arquitetura de código, ERPs</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- STACK RÁPIDA -->
+  <section>
+    <h2>Stack</h2>
+    <div class="tags">
+      <span class="tag">Vue.js</span>
+      <span class="tag">React</span>
+      <span class="tag">Next.js</span>
+      <span class="tag">JavaScript</span>
+      <span class="tag">TypeScript</span>
+      <span class="tag">Node.js</span>
+      <span class="tag">HTML/CSS</span>
+      <span class="tag">Design System</span>
+      <span class="tag">PostgreSQL</span>
+      <span class="tag">MongoDB</span>
+      <span class="tag">React Native</span>
+      <span class="tag">Java</span>
+      <span class="tag">CI/CD</span>
+      <span class="tag">Arquitetura Front-End</span>
+    </div>
+  </section>
+
+  <!-- DESTAQUES & CONQUISTAS -->
+  <section>
+    <h2>Destaques & Conquistas</h2>
+    <ul class="highlights">
+      <li>Bolsa integral no ensino médio em escola particular, por mérito em prova</li>
+      <li>Medalha de bronze em Olimpíada de Matemática</li>
+      <li>Honra ao mérito por notas e frequência</li>
+      <li>Bolsa integral na faculdade via nota do ENEM</li>
+      <li>Pódio em corridas de rua, provas de pista e salto em altura</li>
+      <li>Baixista em banda musical</li>
+      <li>Trajetória de estagiário a sênior em menos de seis anos</li>
+      <li>Domínio de negócios de depósito, logística, financeiro, fiscal e contabilidade</li>
+    </ul>
+  </section>
+
+  <!-- PERFIL PESSOAL -->
+  <section>
+    <h2>Além do código</h2>
+    <p>
+      Casado, pai de uma menina de dois anos e sete meses. Estudante constante — fico de olho em como as evoluções tecnológicas impactam a vida real das pessoas e transformo isso em projetos pessoais. Fui aluno destaque durante toda a vida escolar, fui atleta e músico. Carrego tudo isso comigo no trabalho: disciplina, curiosidade e a convicção de que dá pra fazer bem feito e ainda se divertir no processo.
+    </p>
+  </section>
+
+</div>
+</body>
+</html>
